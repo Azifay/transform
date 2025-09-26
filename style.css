@@ -1,0 +1,126 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    background-color: rgb(26, 52, 137);
+    width: 900px;
+    height: 400px;
+    margin: auto;
+    margin-top: 200px;
+    border-radius: 15px;
+    display: flex;
+    position: relative;
+    align-items: center;
+    justify-content: space-evenly;
+    
+
+}
+.box1{
+    border-radius: 3px;
+    background-color: aqua;
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    left: 200px;
+    top:100px;
+
+
+
+}
+.box2{
+        border-radius: 3px;
+    background-color: rgba(0, 255, 255, 0.763);
+    width: 100px;
+    height: 100px;
+    position: absolute;
+        left: 200px;
+        top:100px;
+
+}
+.box3{
+            border-radius: 3px;
+    background-color: rgba(0, 255, 255, 0.507);
+    width: 100px;
+    height: 100px;
+    position: absolute;
+        left: 200px;
+        top:100px;
+}
+.box4{
+    background-color:rgb(255, 55, 255);
+        width: 100px;
+    height: 100px;
+    position: absolute;
+    border-radius: 15px;
+}
+.box5{
+        background-color:rgba(255, 55, 255, 0.781);
+        width: 100px;
+    height: 100px;
+    position: absolute;
+    border-radius: 15px;
+}
+.box6{
+        background-color:rgba(255, 55, 255, 0.584);
+        width: 100px;
+    height: 100px;
+    position: absolute;
+    border-radius: 15px;
+}
+.box7{
+    background-color: chartreuse;
+
+        width: 100px;
+    height: 100px;
+    position: absolute;
+    border-radius: 100%;
+    left: 650px;
+}
+.box9{
+        background-color: rgba(128, 255, 0, 0.5);
+
+        width: 100px;
+    height: 100px;
+    position: absolute;
+    border-radius: 100%;
+    left: 650px;
+}
+.box8{
+        background-color: rgba(128, 255, 0, 0.74);
+
+        width: 100px;
+    height: 100px;
+    position: absolute;
+    border-radius: 100%;
+    left: 650px;
+}
+.container:hover .box1{
+    transform: translate(50px,50px);
+    transition: 1s;
+
+}
+.container:hover .box2{
+    transform: translate(25px,25px);
+    transition: 1s;
+}
+.container:hover .box4{
+transform: translate(50px,-15px)rotate(40deg);
+
+transition: 1s;
+
+}
+.container:hover .box5{
+    transform: translate(25px,-7.5px)rotate(22.5deg);
+    transition: 1s;
+}
+.container:hover .box7{
+    transform: translate(-50px);
+    transition: 1s;
+
+}
+.container:hover .box8{
+    transform: translate(-25px);
+    transition: 1s;
+}
